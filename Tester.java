@@ -1,6 +1,6 @@
 import java.util.ListIterator;
 
-public class Tester {
+public class PolynomialTester {
 
     private static int passed = 0;
     private static int failed = 0;
